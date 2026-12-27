@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="markoGrad" x1="4" y1="3" x2="28" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="0.55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded gradient tile -->
+  <rect width="32" height="32" rx="11" fill="url(#markoGrad)"/>
+
+  <!-- Soft "M" with rounded joints and a rounded valley -->
+  <path d="M9.2 22.6V10.4c0-1.1 1.15-1.5 1.7-.62L13.9 15.3a2.55 2.55 0 0 0 4.2 0L21.1 9.78c.55-.88 1.7-.48 1.7.62v12.2"
+        stroke="white" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
