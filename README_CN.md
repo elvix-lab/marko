@@ -167,7 +167,7 @@ npm run package:portable
 ## 支持与交流
 
 - **项目仓库**：[github.com/elvix-lab/marko](https://github.com/elvix-lab/marko)
-- **支持开发**：[爱发电主页](https://afdian.com/a/marko-app) *（个人免费使用，随缘支持）*
+- **支持开发**：[爱发电主页](https://afdian.com/a/elvix-lab) *（个人免费使用，随缘支持）*
 - **交流与反馈**：欢迎通过邮箱 [elwin0204@gmail.com](mailto:elwin0204@gmail.com) 交流使用体验、提交建议或反馈问题；如需加入微信交流群，来信说明「Marko 交流群」即可，我会尽快为你发送入群方式。
 
 ---

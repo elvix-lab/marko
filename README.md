@@ -167,7 +167,7 @@ npm run package:portable
 ## Support & Community
 
 - **Repository**: [github.com/elvix-lab/marko](https://github.com/elvix-lab/marko)
-- **Support Development**: [Afdian](https://afdian.com/a/marko-app) *(free for personal use, voluntary support welcome)*
+- **Support Development**: [Afdian](https://afdian.com/a/elvix-lab) *(free for personal use, voluntary support welcome)*
 - **Community & Feedback**: Email [elwin0204@gmail.com](mailto:elwin0204@gmail.com) for feature requests, bug reports, or to request an invite to the WeChat user group (mention `"Marko 交流群"` in your message).
 
 ---
